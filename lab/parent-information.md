@@ -27,7 +27,7 @@ In einer Zusammenarbeit mit der Arbeitsgruppe Entwicklungspsychologie der Univer
 Hier können Sie die
 <a href="/files/Elterninformation.pdf" target="_blank">Elterninformation</a>
 und die
-<a href="/files/Einverständniserklärung.pdf" target="_blank">Einverständniserklärung</a>
+<a href="/files/Einwilligungserklärung.pdf" target="_blank">Einwilligungserklärung</a>
 herunterladen.
 </p>
 
