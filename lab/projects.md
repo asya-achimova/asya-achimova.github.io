@@ -43,31 +43,7 @@ img {
 }
   </style>
   <body>
-    <div class="container">
-      <div class="text">
-        <h1>Indirect communication</h1>
-        <p> Under what circumstances would you prefer to say that the election outcome was interesting rather than amazing, even if you are truly excited about it? We have developed a probabilistic model of indirect utterances where speakers choose utterances not only to maximize successful information transmission (what your opinion actually is) but also to avoid possible conflict of opinions with the listener. See the full text in <a href="https://doi.org/10.1371/journal.pone.0323839">PLOS One</a>.
-        </p>
-        <p>This project contributes to our understanding of meaning as emerging in conversation. In our case, we show that the same word "interesting" could be interpreted positively or negatively depending on the prior conversation context. We now investigate whether the tendency to use indirect utterances is stable across cultures by comparing German and English speakers. </p>
-      </div>
-      <div class="image">
-        <img src="http://asya-achimova.github.io/files/speaker_trial.png">
-        <figcaption>Sample trial from Achimova et al. (2025)</figcaption>
-      </div>
-    </div>
-    <div class="container">
-      <div class="text">
-        <h1>Role of priors in disambiguation</h1>
-        <p> This research project concerns how understanding language relies on background beliefs of the listener and whether these beliefs reveal themselves in the interpretations. I approach this topic from both experimental and modeling perspectives. Together with Gregory Scontras, Christian Stegemann-Philipps, Johannes Lohmann, and Martin Butz we developed a Rational Speech Act formalism to simulate the inference of priors upon observing a choice of an object in a signaling game.
-        </p>
-        <p>We further investigate how shared beliefs can be discovered in the process of chooosing and interpreting ambiguous utterances. Here, we investigate the phenomenon of indiretness and show how indirect utterances allow speakers to navigate complex communication goals. This project aims to explore how communication contributes to maintaing of social bonds
-        </p>
-      </div>
-      <div class="image">
-        <img src="http://asya-achimova.github.io/files/preference-trial.png">
-      </div>
-    </div>
-    <div class="container">
+      <div class="container">
       <div class="text">
         <h1>Surprising anaphoric references</h1>
         <p> Speakers take into account a number of linguistic and cognitive factors when they choose how to refer to a previously mentioned entity. In this project, we investigate how speakers describe surprising and non-surprising events. To quantify surprise as a cognitive category, we first evaluate what expectations speakers have about possible event progressions. We can further manipulate prior expectations by training the participants possible interactions between novel characters. We then ask participants to create simple narratives and observe how they refer to different characters.
@@ -79,6 +55,18 @@ img {
       </div>
        <div class="image">
         <img src="http://asya-achimova.github.io/lab/abstract_monsters.jpg">
+      </div>
+    </div>
+    <div class="container">
+      <div class="text">
+        <h1>Indirect communication</h1>
+        <p> Under what circumstances would you prefer to say that the election outcome was interesting rather than amazing, even if you are truly excited about it? We have developed a probabilistic model of indirect utterances where speakers choose utterances not only to maximize successful information transmission (what your opinion actually is) but also to avoid possible conflict of opinions with the listener. See the full text in <a href="https://doi.org/10.1371/journal.pone.0323839">PLOS One</a>.
+        </p>
+        <p>This project contributes to our understanding of meaning as emerging in conversation. In our case, we show that the same word "interesting" could be interpreted positively or negatively depending on the prior conversation context. We now investigate whether the tendency to use indirect utterances is stable across cultures by comparing German and English speakers. </p>
+      </div>
+      <div class="image">
+        <img src="http://asya-achimova.github.io/files/speaker_trial.png">
+        <figcaption>Sample trial from Achimova et al. (2025)</figcaption>
       </div>
     </div>
     <div class="container">
@@ -108,6 +96,18 @@ img {
       <div class="image">
         <img src="http://asya-achimova.github.io/files/irony_panda.jpg">
         <figcaption>https://www.pinterest.com/pin/147211481548194246/</figcaption>
+      </div>
+    </div>
+    <div class="container">
+      <div class="text">
+        <h1>Role of priors in disambiguation</h1>
+        <p> This research project concerns how understanding language relies on background beliefs of the listener and whether these beliefs reveal themselves in the interpretations. I approach this topic from both experimental and modeling perspectives. Together with Gregory Scontras, Christian Stegemann-Philipps, Johannes Lohmann, and Martin Butz we developed a Rational Speech Act formalism to simulate the inference of priors upon observing a choice of an object in a signaling game.
+        </p>
+        <p>We further investigate how shared beliefs can be discovered in the process of chooosing and interpreting ambiguous utterances. Here, we investigate the phenomenon of indiretness and show how indirect utterances allow speakers to navigate complex communication goals. This project aims to explore how communication contributes to maintaing of social bonds
+        </p>
+      </div>
+      <div class="image">
+        <img src="http://asya-achimova.github.io/files/preference-trial.png">
       </div>
     </div>
   </body>
