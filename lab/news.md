@@ -18,6 +18,36 @@ permalink: /lab/news/
 
 ## 2026
 
+**December**
+
+- Laura and our student assistant Lara visited an elementary school in Tübingen to carry out an irony comprehension task as well as a Theory of Mind task with around 70 children. We were able to visit the school thanks to a collaboration with Prof. Claudia Friedrich from the Psychology department. Students from her developmental psychology seminar assisted us with testing the children. 
+
+<figure style="float: left; margin: 0 15px 15px 0; width: 300px;">
+
+  <img src="http://asya-achimova.github.io/lab/setup_laura.jpeg"
+       style="width: 100%; height: auto display: block;" />
+
+  <figcaption style="text-align: center font-size: 0.9em; color: #666;">
+The setup that was used for testing.
+  </figcaption>
+
+</figure>
+<figure style="float: left; margin: 0 15px 15px 0; width: 300px;">
+
+  <img src="http://asya-achimova.github.io/lab/laura_and_lara.jpeg"
+       style="width: 100%; height: auto display: block;" />
+
+  <figcaption style="text-align: center font-size: 0.9em; color: #666;">
+Our student assistant, Lara, accompanied Laura on her visit to the school.
+  </figcaption>
+
+</figure>
+
+<div style="clear: both;"></div>
+
+- Ivan presented "Unexpected events and explicit reference: A noisy-channel RSA model" at the [Computational Psycholinguistics Meeting 2026](https://cpl2026.sites.uu.nl/) in Utrecht.
+
+
 **October**
 
 - Ivan's paper got published! Check out "Event plausibility modulates production and comprehension of referential expressions.", co-authored with Vera Demberg, Martin V. Butz and Asya Achimova: [link](https://www.sciencedirect.com/science/article/pii/S0749596X26000902?via%3Dihub).
