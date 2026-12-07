@@ -17,6 +17,10 @@ author_profile: true
 
 ## 2026
 
+Strategic indirectness. Workshop "Open Texture – From Indeterminacy & Underdetermination to Strategic Speech". Talk presented at <i>Collaborative Research Center Linguistic Creativity in Communication</i>. Bielefeld University, Germany. November 27, 2026.
+
+Early and late integration of incongruent information: evidence from self-paced reading. Talk presented at <i>Psycholinguistics and Cognitive Modeling Research</i> Colloquium. University of Stuttgart, Germany. 2026.
+
 Krasikova, N., König, P., & A. Achimova. Credibility of presupposed and asserted information. Poster presented at <i>Linguistic Evidence 2026</i>. Mannheim, Germany. October 16, 2026. 
 
 Achimova, A. Causal Structure of Events Affects the Processing of Event Descriptions. Talk presented at the <i>Learning and Using Linguistic Structure: Computational and Experimental Perspectives</i> Workshop. The University of North Carolina at Chapel Hill, USA. September 25, 2026.
