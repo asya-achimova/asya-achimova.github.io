@@ -39,6 +39,8 @@ Rygaev, I., Demberg, V., Butz, M.V., & A. Achimova. (2027). Event predictability
 
 **2026**
 
+Gotzner, N., Achimova, A., Allott, N., Bambini, V., Barthel, M., Bischetti, L., Bott, L., Breheny, R., Champagne-Lavau, M., Cummins, C., Domaneschi, F., Foppolo, F., Franke, M., Frau, F., Giunta, G., Haigh, M., Katsos, N., Kim, C. S., Kissine, M., Kronmüller, E., Loureda, Ó., Maillat, D., Marty, P., Mazzaggio, G., Mazzarella, D., Noveck, I., Panzeri, F., Politzer-Ahles, S., Pouscoulous, N., Rees, A., Sanders, T. J., Sauerland, U., Schumacher, P. B., Scontras, G., Shetreet, E., Spychalska, M., Sun, C., Tomasello, R., Turco, G., van Tiel, B. & Zufferey, S. (2026). Toward a future research agenda for experimental pragmatics: 100 or more questions for the field. <i>Journal of Experimental Pragmatics 1(1)</i>. <a href = "https://doi.org/10.14324/111.444/jxprag.4187">open access</a>
+
 Achimova, A., Musolino, J., Pasquinelli, R., & B. Landau. (2026). Logic and felicity in the face of intellectual disability: Linguistic scales and Williams Syndrome. <i>Language Learning and Development</i>, 1-30. <a href ="https://doi.org/10.1080/15475441.2026.2702526">open access</a>
 
 **2025**
